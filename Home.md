@@ -1,6 +1,6 @@
-HitmanAbsolutionSDK wiki!
+# HitmanAbsolutionSDK wiki!
 
-Resources
+## Resources
  - Header (pc_headerlib)
 ```
 struct __cppobj SHeaderLibrary
