@@ -1,10 +1,10 @@
 # HitmanAbsolutionSDK wiki!
 
 ## Resources
-### - Header\
+- Header\
 [pc_headerlib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
 
- - ###Resource Data\
+- Resource Data\
 [pc_resourcelib]
 ```
 struct __cppobj ZResourceLibraryInfo
