@@ -1,4 +1,4 @@
-# HitmanAbsolutionSDK wiki!
+# Hitman Absolution SDK wiki!
 
 ## Resources
 - Header\
