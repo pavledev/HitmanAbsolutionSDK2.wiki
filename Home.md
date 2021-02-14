@@ -6,3 +6,9 @@
 
 - Resource Data\
 [pc_resourcelib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_RESOURCELIB-Format)
+
+## HUD
+- [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
+- [Remove Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Remove-Text)
+- [Update Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Update-Text)
+- [Update Text Position](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Update-Text-Position)
