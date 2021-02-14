@@ -1,5 +1,5 @@
 ```
-struct __cppobj ZResourceLibraryInfo
+class ZResourceLibraryInfo
 {
   TArray<int> m_StreamingStates;
   ZResourceStub *m_pLibraryStub;
@@ -14,7 +14,7 @@ struct __cppobj ZResourceLibraryInfo
   int m_LocalizationCategory;
 };
 
-struct __cppobj SResourceLibraryEntry
+class SResourceLibraryEntry
 {
   ZResourceStub *pStub;
   unsigned int nDataSize;
