@@ -3,14 +3,14 @@
 ## Resources
  - Header (pc_headerlib)
 ```
-struct __cppobj SHeaderLibrary
+class SHeaderLibrary
 {
   TArray<SHeaderLibraryChunk> chunks;
   TArray<ZString> externalResourceIds;
   __int64 ridSource;
 };
 
-struct __cppobj SHeaderLibraryChunk
+class SHeaderLibraryChunk
 {
   ZString sLibraryID;
   unsigned int nOffset;
