@@ -10,10 +10,16 @@ struct __cppobj SHeaderLibrary
   __int64 ridSource;
 };
 
-struct __cppobj TArray<SHeaderLibraryChunk>
+struct __cppobj SHeaderLibraryChunk
 {
-  SHeaderLibraryChunk *m_pStart;
-  SHeaderLibraryChunk *m_pEnd;
-  SHeaderLibraryChunk *m_pLast;
+  ZString sLibraryID;
+  unsigned int nOffset;
+  char nFlags;
+  unsigned int localizationCategory;
+  TArray<ZString> sLanguages;
+  TArray<int> states;
+  TArray<TArray<unsigned char> > resourceHeaders;
+  TArray<unsigned int> ridMappingIndices;
+  TArray<unsigned __int64> ridMappingIDs;
 };
 ```
