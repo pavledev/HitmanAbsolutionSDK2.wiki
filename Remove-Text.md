@@ -1,0 +1,3 @@
+```
+hudManager->RemoveText(textID);
+```
