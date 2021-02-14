@@ -13,4 +13,10 @@ struct __cppobj ZResourceLibraryInfo
   TArray<ZString> m_Languages;
   int m_LocalizationCategory;
 };
+
+struct __cppobj SResourceLibraryEntry
+{
+  ZResourceStub *pStub;
+  unsigned int nDataSize;
+};
 ```
