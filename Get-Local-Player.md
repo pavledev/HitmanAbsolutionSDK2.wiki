@@ -1,4 +1,4 @@
-```
+```cpp
 static ZHitman5* GetLocalPlayer()
 {
     static ZLevelManager* levelManager = reinterpret_cast<ZLevelManager*>(Globals::g_pLevelManagerSingleton);
