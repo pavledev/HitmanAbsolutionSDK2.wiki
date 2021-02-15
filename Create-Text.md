@@ -1,4 +1,4 @@
-```
+```cpp
 string txt = "Hello World!!!";
 ZString text = {};
 text.m_chars = txt.c_str();
