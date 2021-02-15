@@ -16,3 +16,4 @@
 
 ## Player
 - [Get Local Player](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Get-Local-Player)
+- [Get Player Position](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Get-Player-Position)
