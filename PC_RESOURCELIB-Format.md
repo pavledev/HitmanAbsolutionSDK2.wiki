@@ -1,4 +1,4 @@
-```
+```cpp
 class ZResourceLibraryInfo
 {
   TArray<int> m_StreamingStates;
