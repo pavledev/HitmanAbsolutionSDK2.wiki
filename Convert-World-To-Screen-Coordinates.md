@@ -1,4 +1,4 @@
-```
+```cpp
 static ZLevelManager* levelManager = reinterpret_cast<ZLevelManager*>(Globals::g_pLevelManagerSingleton);
 
 if (!levelManager)
