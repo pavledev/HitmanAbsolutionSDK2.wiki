@@ -13,3 +13,6 @@
 - [Update Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Update-Text)
 - [Update Text Position](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Update-Text-Position)
 - [Convert World To Screen Coordinates](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Convert-World-To-Screen-Coordinates)
+
+## Player
+- [Get Local Player](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Get-Local-Player)
