@@ -1,14 +1,4 @@
 ```cpp
-struct SResourceHeaderHeader
-{
-    unsigned int m_type;
-    unsigned int m_nReferencesChunkSize;
-    unsigned int m_nStatesChunkSize;
-    unsigned int m_nDataSize;
-    unsigned int m_nSystemMemoryRequirement;
-    unsigned int m_nVideoMemoryRequirement;
-};
-
 class SHeaderLibrary
 {
     TArray<SHeaderLibraryChunk> chunks;
@@ -27,5 +17,15 @@ class SHeaderLibraryChunk
     TArray<TArray<unsigned char> > resourceHeaders;
     TArray<unsigned int> ridMappingIndices;
     TArray<unsigned __int64> ridMappingIDs;
+};
+
+struct SResourceHeaderHeader
+{
+    unsigned int m_type;
+    unsigned int m_nReferencesChunkSize;
+    unsigned int m_nStatesChunkSize;
+    unsigned int m_nDataSize;
+    unsigned int m_nSystemMemoryRequirement;
+    unsigned int m_nVideoMemoryRequirement;
 };
 ```
