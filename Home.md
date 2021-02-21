@@ -7,6 +7,9 @@
 - Resource Data\
 [pc_resourcelib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_RESOURCELIB-Format)
 
+- Package List
+[pc_packagelist](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
+
 ## HUD
 - [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
 - [Remove Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Remove-Text)
