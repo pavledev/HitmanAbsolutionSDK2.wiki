@@ -5,6 +5,7 @@ class Header
     unsigned int numOfResourceIdentifiers;
     unsigned int offsetToFlag;
     unsigned int offsetToFirstFileName;
+    unsigned int flag;
     TArray<unsigned int> fileNameOffsets;
     TArray<string> fileNames;
     SHeaderLibrary headerLibrary;
