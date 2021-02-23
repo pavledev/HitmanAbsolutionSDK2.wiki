@@ -1,4 +1,15 @@
 ```cpp
+class Header
+{
+    SResourceHeaderHeader resourceHeaderHeader;
+    unsigned int numOfResourceIdentifiers;
+    unsigned int offsetToFlag;
+    unsigned int offsetToFirstFileName;
+    TArray<unsigned int> fileNameOffsets;
+    TArray<string> fileNames;
+    SHeaderLibrary headerLibrary;
+}
+
 struct SResourceHeaderHeader
 {
     unsigned int m_type;
