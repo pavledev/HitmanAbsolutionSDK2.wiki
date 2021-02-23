@@ -9,7 +9,7 @@ class Header
     TArray<unsigned int> fileNameOffsets;
     TArray<string> fileNames;
     SHeaderLibrary headerLibrary;
-}
+};
 
 struct SResourceHeaderHeader
 {
