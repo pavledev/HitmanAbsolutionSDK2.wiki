@@ -11,7 +11,7 @@
 [pc_packagelist](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
 
 ## File Formats
-RenderPrimitive (PRIM)\
+- RenderPrimitive (PRIM)\
 [prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
 
 ## HUD
