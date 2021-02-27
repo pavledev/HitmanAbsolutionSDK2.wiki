@@ -1,5 +1,7 @@
 ```cpp
-ZResourceID::GetRoot(idResource, &idLibrary);
+ZResourceID idLibrary = {};
+idResource->GetRoot(&idLibrary);
+
 ZString lower = {};
 idLibrary.m_uri->ToLower(&lower);
 
