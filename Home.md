@@ -15,8 +15,8 @@
 [prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
 
 ## Resource Names and Resource IDs
-- Outfit Resource IDs\
-[outfitResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
+- [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
+[outfitResourceIDs]
 - Outfit Names\
 [outfitNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
 - Item Resource IDs\
