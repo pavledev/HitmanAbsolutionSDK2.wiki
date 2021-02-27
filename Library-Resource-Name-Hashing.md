@@ -5,7 +5,6 @@ idResource->GetRoot(&idLibrary);
 ZString lower = {};
 idLibrary.m_uri->ToLower(&lower);
 
-ZString* lower = ZString::ToLower(&v12, (ZString *)&hash);
 unsigned __int64 hash = Compute64bitsMD5(lower);
 
 ZRuntimeResourceID *result;
