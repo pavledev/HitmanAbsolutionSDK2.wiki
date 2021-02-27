@@ -22,6 +22,10 @@
 - [Weapon Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Resource-IDs)
 - [Weapon Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Names)
 
+## Resource Name Hashing (MD5)
+[Library Resource Name Hashing](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Library-Resource-Name-Hashing)
+[Non Library Resource Name Hashing](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Non-Library-Resource-Name-Hashing)
+
 ## HUD
 - [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
 - [Remove Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Remove-Text)
