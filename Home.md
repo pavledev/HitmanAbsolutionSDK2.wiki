@@ -19,6 +19,10 @@
 [outfitResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
 - Outfit Names\
 [outfitNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
+- Item Resource IDs\
+[itemResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Resource-IDs)
+- Item Names\
+[itemNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Names)
 
 ## HUD
 - [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
