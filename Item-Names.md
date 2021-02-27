@@ -1,97 +1,105 @@
-```cpp
-enum eItemType : __int32
-{
-    eCC_FireExtinguisher_01 = 0x0,
-    eCC_Knife = 0xA,
-    eCC_Axe = 0x14,
-    eCC_PetrolCan = 0x1E,
-    eCC_Shovel = 0x28,
-    eCC_Hammer = 0x32,
-    eCC_Cleaver = 0x3C,
-    eCC_AntitankMine = 0x46,
-    eCC_C4Brick = 0x50,
-    eCC_RemoteExplosive = 0x5A,
-    eDetonator = 0x64,
-    eCC_Wrench = 0x6E,
-    eCC_Dildo = 0x78,
-    eCC_Bottle = 0x82,
-    eCC_Saw = 0x8C,
-    eCC_Screwdriver = 0x96,
-    eCC_MetalPipe = 0xA0,
-    eCC_Gavel = 0xAA,
-    eCC_Radio = 0xB4,
-    eCC_Bong = 0xBE,
-    eCC_Statue_Bust_A = 0xC8,
-    eGun_44AutoMag = 0xD2,
-    eGun_44AutoMagSilenced = 0xDC,
-    eGun_Derringer = 0xE6,
-    eGun_Glock = 0xF0,
-    eGun_GlockDirty = 0xFA,
-    eGun_GlockSilenced = 0x104,
-    eGun_HardBaller_01 = 0x10E,
-    eGun_HardBallerSilenced = 0x118,
-    eGun_Sig226 = 0x122,
-    eGun_Sig226Silenced = 0x12C,
-    eGun_Sphinx3000 = 0x136,
-    eGun_Taurus24_7 = 0x140,
-    eGun_Taurus24_7Silenced = 0x14A,
-    eGun_Spotter = 0x154,
-    eOther_MG = 0x15E,
-    eOther_RPG = 0x168,
-    eRevolver_PoliceRevolver = 0x172,
-    eRevolver_Snubnosed = 0x17C,
-    eRevolver_Taurus = 0x186,
-    eRifle_HK416 = 0x190,
-    eRifle_HK416Scope = 0x19A,
-    eRifle_HK416Silenced = 0x1A4,
-    eRifle_PumpRifle = 0x1AE,
-    eRifle_SG552 = 0x1B8,
-    eRifle_SG552Scope = 0x1C2,
-    eShotgun_M500 = 0x1CC,
-    eShotgun_M500New = 0x1D6,
-    eSMG_HK_UMP = 0x1E0,
-    eSMG_HK_UMPFlashlight = 0x1EA,
-    eSMG_HK_UMPScope = 0x1F4,
-    eSMG_HK_UMPSilenced = 0x1FE,
-    eSMG_TMP = 0x208,
-    eSniper_AS50 = 0x212,
-    eSniper_Remington700 = 0x21C,
-    eSniper_SakoTRG = 0x226,
-    eSniper_SakoTRGSilenced = 0x230,
-    eItemAmmo = 0x23A,
-    eCC_FiberWire = 0x244,
-    eOther_ZippoLighter = 0x24E,
-    eOther_Keycard_A = 0x258,
-    eOther_SecurityTape = 0x262,
-    eCC_PowerCord = 0x26C,
-    eCC_PoliceBaton = 0x276,
-    eCC_Scissor = 0x280,
-    eOther_ContractEnvelope = 0x28A,
-    eItemIrrelevantWeapon = 0x294,
-    eCC_BaseballBat = 0x29E,
-    eCC_GlassShiv = 0x2A8,
-    eCC_PoolCue = 0x2B2,
-    eCC_Rake = 0x2BC,
-    eCC_ToyCar = 0x2C6,
-    eCC_Crutch = 0x2D0,
-    eCC_Guitar = 0x2DA,
-    eCC_Iron = 0x2E4,
-    eRifle_Beretta_ARX160 = 0x2F8,
-    eShotgun_Spas12 = 0x320,
-    eShotgun_Spas12_Compact = 0x32A,
-    eShotgun_Silenced = 0x33E,
-    eSMG_AK74u = 0x35C,
-    eSMG_STK = 0x370,
-    eDLC_TEST_FireArm_01 = 0x384,
-    eDLC_TEST_FireArm_02 = 0x385,
-    eDLC_TEST_Prop_01 = 0x386,
-    eDLC_TEST_Prop_02 = 0x387,
-    eHotSauceBarrel = 0x38E,
-    eOther_GenericPickup = 0x398,
-    eCC_SledgeHammer = 0x399,
-    eCC_Katana = 0x39A,
-    eCC_Brick = 0x39B,
-    cCC_Book_A = 0x39C,
-    eUnknownItemType = 0x539,
-};
+```
+propicon_glassshiv_large
+propicon_screwdriver_large
+propicon_keycard_large
+propicon_metalpipe_club_large
+propicon_fibrewire_large
+propicon_filetknife_large
+propicon_golfclub_large
+propicon_robot_a_large
+propicon_warhammer_large
+propicon_fireextinguisher_large
+propicon_firepoker_large
+propicon_remote_explosive_large
+propicon_kitchenknife_large
+propicon_crowbar_large
+propicon_cleaver_a_large
+propicon_scissors_large
+propicon_bottle_hotsauce_a_large
+propicon_hammer_large
+propicon_bottle_beer_a_large
+propicon_bong_large
+propicon_radio_large
+propicon_banana_large
+propicon_iron_large
+propicon_plunger_large
+propicon_judgehammer_large
+propicon_sledgehammer_large
+propicon_dummyarm_large
+propicon_detonator_large
+propicon_mine_b_large
+propicon_securitytape_large
+propicon_hulagirl_a_large
+propicon_book_large
+propicon_katana_large
+propicon_wrench_large
+propicon_mace_spiked_large
+propicon_tomahawk_large
+propicon_travishand_large
+propicon_baseballbat_large
+propicon_dogbone_large
+propicon_jerrycan_a_large
+propicon_c4_large
+propicon_cattleprod_large
+propicon_powercord_large
+propicon_battleaxe_large
+propicon_agencytantoknife_large
+propicon_statue_bust_a_large
+propicon_billspike_large
+propicon_measuringtape_large
+propicon_police_baton_large
+propicon_brick_large
+propicon_axelumber_large
+propicon_syringe_large
+propicon_coffeemug_large
+propicon_tnt_large
+propicon_mine_a_large
+propicon_mace_large
+propicon_foldingknife_large
+propicon_vase_a_large
+propicon_fireaxe_large
+item_syringe
+item_book_a
+item_screwdriver
+item_hammer
+item_agencytantoknife
+item_bottle_beer_a
+item_plunger
+item_cleaver_a
+item_mace
+item_judgehammer
+item_sledgehammer
+item_mine_a
+item_baseballbat
+item_kitchenknife
+item_wrench
+item_glassshiv
+item_radio
+item_mine_b
+item_crashtestdummyarm
+item_powercord
+item_fireaxe
+item_statue_bust_a
+donotuse_item_banana
+item_metalpipe_club
+item_bong
+item_cattleprod
+item_hulagirl_a
+item_axelumber
+item_c4
+item_filetknife
+item_scissors
+item_golfclub
+item_crowbar
+item_brick
+item_foldingknife
+item_mace_spiked
+item_fireextinguisher
+item_jerrycan_a
+item_iron
+item_battleaxe
+item_police_baton
+item_bottle_hotsauce_a
+item_coffeemug
+item_robot_a
 ```
