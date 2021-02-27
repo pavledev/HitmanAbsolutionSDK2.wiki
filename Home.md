@@ -1,7 +1,6 @@
 # Hitman Absolution SDK wiki!
 
 ## Resources
-  - ###Resource File Formats\
   - Header\
   [pc_headerlib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
 
