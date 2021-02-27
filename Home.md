@@ -14,7 +14,7 @@
 - RenderPrimitive (PRIM)\
 [prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
 
-## File Names and Resource IDs
+## Resource Names and Resource IDs
 - Outfit Resource IDs\
 [outfitResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
 - Outfit Names\
