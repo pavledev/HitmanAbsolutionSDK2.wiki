@@ -10,11 +10,15 @@
   - Package List\
   [pc_packagelist](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
 
-- File Names
-
 ## File Formats
 - RenderPrimitive (PRIM)\
 [prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
+
+## File Names
+- Outfit Resource IDs
+[outfitResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
+- Outfit Names
+[outfitNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
 
 ## HUD
 - [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
