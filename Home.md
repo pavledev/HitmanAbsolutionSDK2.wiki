@@ -23,6 +23,10 @@
 [itemResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Resource-IDs)
 - Item Names\
 [itemNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Names)
+- Weapon Resource IDs\
+[weaponResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Resource-IDs)
+- Weapon Names\
+[weaponNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Names)
 
 ## HUD
 - [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
