@@ -14,10 +14,10 @@
 - RenderPrimitive (PRIM)\
 [prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
 
-## File Names
-- Outfit Resource IDs
+## File Names and Resource IDs
+- Outfit Resource IDs\
 [outfitResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
-- Outfit Names
+- Outfit Names\
 [outfitNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
 
 ## HUD
