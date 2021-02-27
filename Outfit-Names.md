@@ -1,3 +1,4 @@
+```
 [[assembly:/templates/characters/hitman/outfits/hitmanmodels.template?/hitman_decline_burned.entitytemplate].pc_resourcelibdef].pc_idmap
 [[assembly:/templates/characters/hitman/outfits/hitmanmodels.template?/hitman_decline_burned.entitytemplate].pc_resourcelibdef](0002).pc_resourcelib
 [[assembly:/templates/characters/hitman/outfits/hitmanmodels.template?/hitman_brandnewsuit_nogloves.entitytemplate].pc_resourcelibdef].pc_idmap
@@ -350,3 +351,4 @@
 [[assembly:/templates/characters/hitman/outfits/hmas_police_01.template?/hope_variation_02.entitytemplate].pc_resourcelibdef](0002).pc_resourcelib
 [[assembly:/templates/characters/hitman/outfits/hmas_police_01.template?/hope_variation_04.entitytemplate].pc_resourcelibdef].pc_idmap
 [[assembly:/templates/characters/hitman/outfits/hmas_police_01.template?/hope_variation_04.entitytemplate].pc_resourcelibdef](0002).pc_resourcelib
+```
