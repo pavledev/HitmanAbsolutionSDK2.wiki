@@ -16,17 +16,11 @@
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
-[outfitResourceIDs]
-- Outfit Names\
-[outfitNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
-- Item Resource IDs\
-[itemResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Resource-IDs)
-- Item Names\
-[itemNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Names)
-- Weapon Resource IDs\
-[weaponResourceIDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Resource-IDs)
-- Weapon Names\
-[weaponNames](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Names)
+- [Outfit Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
+- [Item Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Resource-IDs)
+- [Item Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Names)
+- [Weapon Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Resource-IDs)
+- [Weapon Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Names)
 
 ## HUD
 - [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
