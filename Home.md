@@ -42,3 +42,6 @@
 
 ## Actors
 - [List All Actors](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Actors)
+
+## Items
+- [List All Items](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Items)
