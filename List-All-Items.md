@@ -1,4 +1,4 @@
-```
+```cpp
 static ZHM5ActionManager* actionManager = reinterpret_cast<ZHM5ActionManager*>(Globals::g_pHM5ActionManagerSingleton);
 
 TSListIterator<SActionTreeEntry> iterator;
