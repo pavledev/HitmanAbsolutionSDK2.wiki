@@ -45,6 +45,7 @@
 
 ## Actors
 - [List All Actors](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Actors)
+- [Get Aimed Actors](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Get-Aimed-Actors)
 
 ## Items
 - [List All Items](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Items)
