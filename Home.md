@@ -43,7 +43,7 @@
 ## Interface References
 - [Get Interface Reference From Enitity Reference](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Get-Interface-Reference-From-Enitity-Reference)
 
-## Entity Reference
+## Entity References
 - [Get Type Of Entity](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Get-Type-Of-Entity)
 
 ## Actors
