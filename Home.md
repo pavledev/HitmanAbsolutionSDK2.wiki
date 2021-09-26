@@ -54,4 +54,4 @@
 - [List All Items](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Items)
 
 ## Props (Cars, Gas Cylinders, Petrol Cans)
-- [List All Props](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Items)
+- [List All Props](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Props)
