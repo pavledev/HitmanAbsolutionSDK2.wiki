@@ -7,15 +7,15 @@ TBinaryTreeNode<TEntityRef<ZSpatialEntity> const>* node;
 
 for (int i = 0; i < propsSize; i++)
 {
-	node = &propIterator.Node();
+    node = &propIterator.Node();
 
-	if (!node)
-	{
-		propIterator.operator++();
+    if (!node)
+    {
+        propIterator.operator++();
 
-		continue;
-	}
+	continue;
+    }
 
-	propIterator.operator++();
+    propIterator.operator++();
 }
 ```
