@@ -1,5 +1,11 @@
 # Hitman Absolution SDK wiki!
 
+## Setup (Classes that should be exported)
+  - [engine.exe](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-engine.exe)
+  - [hitman5Dll.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-hitman5Dll)
+  - [runtime.entity.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime.entity.dll)
+  - [runtime_physics_physx.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime_physics_physx.dll)
+
 ## Resources
   - Header\
   [pc_headerlib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
@@ -12,7 +18,7 @@
 
 ## File Formats
 - RenderPrimitive (PRIM)\
-[prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
+  [prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
