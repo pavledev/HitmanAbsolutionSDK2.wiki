@@ -30,6 +30,6 @@ ZProtoCombatSituation\
 ZHM5BaseInventory\
 
 -------------------------------------
-Classes that should be modified:\
+Classes that should be modified:
 
 ZHitman5
