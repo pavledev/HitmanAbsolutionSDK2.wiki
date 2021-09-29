@@ -30,6 +30,6 @@ ZProtoCombatSituation\
 ZHM5BaseInventory\
 
 -------------------------------------
-Classes that should be modified:
+Classes which functions should be modified to be public:
 
 ZHitman5
