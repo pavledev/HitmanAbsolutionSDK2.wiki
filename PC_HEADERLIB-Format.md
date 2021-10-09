@@ -2,7 +2,7 @@
 class Header
 {
     SResourceHeaderHeader resourceHeaderHeader;
-    unsigned int numOfResourceIdentifiers;
+    unsigned int numOfExternalResourceIds;
     unsigned int offsetToFlag;
     unsigned int offsetToFirstFileName;
     unsigned int flag;
