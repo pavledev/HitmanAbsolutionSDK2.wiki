@@ -9,6 +9,6 @@ struct Resource
     unsigned int dataSize; //Big endian
     int unk3;
     char* data;
-    int sectionHeaderGUID;
+    SCustomSectionHeader customSectionHeader
 };
 ```
