@@ -8,7 +8,7 @@ struct Resource
     char unk2;
     unsigned int dataSize; //Big endian
     int unk3;
-    char* data;
-    map<SCustomSectionHeader, char*> sections;
+    void* data;
+    map<SCustomSectionHeader, void*> sections;
 };
 ```
