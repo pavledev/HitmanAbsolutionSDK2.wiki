@@ -16,7 +16,7 @@
   - Package List\
   [pc_packagelist](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
 
-  - Structure Of Binary Files
+  - Structure Of Binary Files\
   [BIN2](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-Of-Binary-Files)
 
 ## File Formats
