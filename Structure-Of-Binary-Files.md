@@ -1,13 +1,17 @@
 ```cpp
-struct Resource
+struct BinaryDataHeader
 {
     string magic; //BIN2 and BIN1
-    char unk1;
+    Flags flags;
     unsigned char alignment;
     unsigned char sectionsCount;
-    char unk2;
-    unsigned int dataSize; //Big endian
-    int unk3;
+    unsigned char unused_byte;
+    unsigned char unused_byte;
+    unsigned char dataLength0;
+    unsigned char dataLength1;
+    unsigned char dataLength2;
+    unsigned char dataLength3;
+    int unused_dword;
     void* data;
     map<SCustomSectionHeader, void*> sections;
 };
