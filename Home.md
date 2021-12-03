@@ -20,8 +20,14 @@
   [BIN2](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-Of-Binary-Files)
 
 ## File Formats
-- RenderPrimitive (PRIM)\
-  [prim](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/RenderPrimitive-Format)
+- Template Entity (pc_entitytemplate - TEMP)\
+  [TEMP](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
+- Template Entity Blueprint (pc_entityblueprint - TBLU)\
+  [TBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity-Blueprint)
+- CPP Entity (pc_entitytype - CPPT)\
+  [CPPT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
+- CPP Entity Blueprint (pc_entityblueprint - CBLU)\
+  [CBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
