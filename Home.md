@@ -28,6 +28,8 @@
   [CPPT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
 - CPP Entity Blueprint (pc_entityblueprint - CBLU)\
   [CBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
+- Crowd Map Data (pc_crmd - CRMD)\
+  [CRMD](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
