@@ -16,4 +16,5 @@ struct SCrowdMapData
     SMatrix m_mObjectToWorld;
     SVector3 m_vGlobalSize;
     float m_nGridGeneratorOffset;
+};
 ```
