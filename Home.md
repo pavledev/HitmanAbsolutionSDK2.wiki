@@ -30,6 +30,8 @@
   [CBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
 - Crowd Map Data (pc_crmd - CRMD)\
   [CRMD](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
+- Render Texture (pc_tex - TEXT)\
+  [TEXT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
