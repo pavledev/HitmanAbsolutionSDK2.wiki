@@ -28,6 +28,8 @@
   [CPPT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
 - CPP Entity Blueprint (pc_entityblueprint - CBLU)\
   [CBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
+- Behavior Tree Entity Blueprint (AIBB)\
+  [AIBB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
 - Crowd Map Data (pc_crmd - CRMD)\
   [CRMD](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
 - Render Texture (pc_tex - TEXT)\
