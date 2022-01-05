@@ -28,7 +28,7 @@ class SHeaderLibrary
     __int64 ridSource;
 };
 
-class SHeaderLibraryChunk
+struct SHeaderLibraryChunk
 {
     ZString sLibraryID;
     unsigned int nOffset;
