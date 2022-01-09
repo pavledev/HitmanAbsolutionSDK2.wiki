@@ -20,20 +20,25 @@
   [BIN2](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-Of-Binary-Files)
 
 ## File Formats
-- Template Entity (pc_entitytemplate - TEMP)\
+- Templates
+  - TEMP
+- Template Entity (pc_entitytemplate)\
   [TEMP](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
-- Template Entity Blueprint (pc_entityblueprint - TBLU)\
+- Template Entity Blueprint (pc_entityblueprint)\
   [TBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity-Blueprint)
-- CPP Entity (pc_entitytype - CPPT)\
+- CPP Entity (pc_entitytype)\
   [CPPT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
-- CPP Entity Blueprint (pc_entityblueprint - CBLU)\
+- CPP Entity Blueprint (pc_entityblueprint)\
   [CBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
-- Behavior Tree Entity Blueprint (AIBB)\
+- Behavior Tree Entity Blueprint\
   [AIBB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
-- Crowd Map Data (pc_crmd - CRMD)\
+- Crowd Map Data (pc_crmd)\
   [CRMD](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
-- Render Texture (pc_tex - TEXT)\
+- Render Texture (pc_tex)\
   [TEXT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
+- Scaleform
+  [SWFF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/SWFF)
+  [GFXF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
