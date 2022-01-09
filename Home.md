@@ -20,7 +20,7 @@
   [BIN2](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-Of-Binary-Files)
 
 ## File Formats
-- Templates
+- Template
   - Template Entity (pc_entitytemplate)\
     [TEMP](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
   - Template Entity Blueprint (pc_entityblueprint)\
@@ -34,10 +34,13 @@
   - Behavior Tree Entity Blueprint\
     [AIBB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
 
-- Crowd Map Data (pc_crmd)\
-  [CRMD](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
-- Render Texture (pc_tex)\
-  [TEXT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
+- Crowd
+  - Crowd Map Data (pc_crmd)\
+    [CRMD](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
+
+- Texture
+  - Render Texture (pc_tex)\
+    [TEXT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
 - Scaleform
   [SWFF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/SWFF)
   [GFXF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
