@@ -29,7 +29,6 @@
     [CPPT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
   - CPP Entity Blueprint (pc_entityblueprint)\
     [CBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
-
 - Behavior Tree
   - Behavior Tree Entity Blueprint\
     [AIBB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
