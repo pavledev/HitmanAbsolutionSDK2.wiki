@@ -42,8 +42,10 @@
   - Render Texture (pc_tex)\
     [TEXT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
 - Scaleform
-  [SWFF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/SWFF)\
-  [GFXF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
+  - SWFF
+    [SWFF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/SWFF)\
+  - GFXF
+    [GFXF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
