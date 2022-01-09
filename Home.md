@@ -49,19 +49,19 @@
     [GFXF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
 
 - Audio
-  - FSBF
+  - FSBF\
     [FSBF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBF)
-  - FSBM
+  - FSBM\
     [FSBM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
-  - FSBS
+  - FSBS\
     [FSBS]
-  - Music Composition Blueprint
+  - Music Composition Blueprint\
     [MUCB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
-  - WaveBank
+  - WaveBank\
     [WAVB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
 
 - Video
-  - BINK
+  - BINK\
     [pc_binkvid](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/BINK)
 
 ## Resource Names and Resource IDs
