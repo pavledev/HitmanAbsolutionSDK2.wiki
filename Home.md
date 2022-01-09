@@ -41,11 +41,28 @@
 - Texture
   - Render Texture (pc_tex)\
     [TEXT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
+
 - Scaleform
   - SWFF\
     [SWFF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/SWFF)
   - GFXF\
     [GFXF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
+
+- Audio
+  - FSBF
+    [FSBF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBF)
+  - FSBM
+    [FSBM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
+  - FSBS
+    [FSBS]
+  - Music Composition Blueprint
+    [MUCB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
+  - WaveBank
+    [WAVB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
+
+- Video
+  - BINK
+    [pc_binkvid](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/BINK)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
