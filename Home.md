@@ -66,6 +66,8 @@
 
 - Global Resource Index\
   [GIDX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
+- Text List\
+  [TELI](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
 
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
