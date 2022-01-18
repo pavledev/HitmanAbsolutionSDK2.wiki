@@ -64,6 +64,9 @@
   - BINK\
     [pc_binkvid](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/BINK)
 
+- Global Resource Index\
+  [GIDX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
+
 ## Resource Names and Resource IDs
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
 - [Outfit Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
