@@ -54,7 +54,7 @@
   - FSBM\
     [FSBM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
   - FSBS\
-    [FSBS]
+    [FSBS](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBS)
   - Music Composition Blueprint\
     [MUCB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
   - WaveBank\
