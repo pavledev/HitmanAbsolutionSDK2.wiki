@@ -25,7 +25,7 @@ class SHeaderLibrary
 {
     TArray<SHeaderLibraryChunk> chunks;
     TArray<ZString> externalResourceIds;
-    __int64 ridSource;
+    long long ridSource;
 };
 
 struct SHeaderLibraryChunk
@@ -38,6 +38,6 @@ struct SHeaderLibraryChunk
     TArray<int> states;
     TArray<TArray<unsigned char> > resourceHeaders;
     TArray<unsigned int> ridMappingIndices;
-    TArray<unsigned __int64> ridMappingIDs;
+    TArray<unsigned long long> ridMappingIDs;
 };
 ```
