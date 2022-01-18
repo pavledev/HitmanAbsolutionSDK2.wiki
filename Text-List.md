@@ -1,14 +1,14 @@
 ```cpp
-struct Entry
+struct STextListEntry
 {
-    unsigned int unknown;
-    unsigned int entryLength;
-    std::string entry;
+    int m_nKey;
+    int m_nLength;
+    char m_aText[1];
 };
 
 struct TELI
 {
     unsigned int numberOfEntries;
-    std::vector<Entry> entries;
+    std::vector<STextListEntry> entries;
 };
 ```
