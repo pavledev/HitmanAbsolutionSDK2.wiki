@@ -1,13 +1,13 @@
 ```cpp
-class Header
+class HeaderLibrary
 {
     SResourceHeaderHeader resourceHeaderHeader;
-    unsigned int numOfExternalResourceIds;
-    unsigned int offsetToFlag;
-    unsigned int offsetToFirstFileName;
+    unsigned int numberOfReferences;
+    unsigned int flagOffset;
+    unsigned int firstResourceIDOffset;
     unsigned int flag;
-    TArray<unsigned int> fileNameOffsets;
-    TArray<string> fileNames;
+    TArray<unsigned int> resourceIDOffsets;
+    TArray<string> resourceIDs;
     SHeaderLibrary headerLibrary;
 };
 
