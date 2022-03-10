@@ -72,6 +72,7 @@
   [PRIM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
 
 ## Resource Names and Resource IDs
+- [Hash List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
 - [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
 - [Outfit Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
 - [Item Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Resource-IDs)
