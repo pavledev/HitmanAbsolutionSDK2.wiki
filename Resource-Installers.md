@@ -8,4 +8,5 @@ ASEB -> runtime.entity ZAspectEntityBlueprintInstaller::Install
 PRIM -> runtime.render ZRenderPrimitiveInstaller::Install
 TEXT -> runtime.render ZRenderTextureInstaller::Install
 BORG -> runtime.animation ZAnimationBoneDataInstaller::Install
+CLOS -> runtime.physics ZClothInstaller::Install
 ```
