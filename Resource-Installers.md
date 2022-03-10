@@ -9,4 +9,6 @@ PRIM -> runtime.render ZRenderPrimitiveInstaller::Install
 TEXT -> runtime.render ZRenderTextureInstaller::Install
 BORG -> runtime.animation ZAnimationBoneDataInstaller::Install
 CLOS -> runtime.physics ZClothInstaller::Install
+CLOT -> runtime.physics ZClothInstaller::Install
+CLOB -> runtime.physics ZClothInstaller::Install
 ```
