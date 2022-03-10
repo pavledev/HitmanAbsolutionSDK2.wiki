@@ -19,6 +19,9 @@
   - Structure Of Binary Files\
   [BIN2](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-Of-Binary-Files)
 
+  - Resource Installers\
+  [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
+
 ## File Formats
 - Template
   - Template Entity (pc_entitytemplate)\
