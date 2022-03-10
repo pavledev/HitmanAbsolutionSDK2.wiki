@@ -40,8 +40,6 @@ struct SPrimObjectHeader : SPrims
 	float vMax[3];
 };
 
-#pragma once
-
 struct SPrimObject : SPrims
 {
 	enum SUBTYPE
