@@ -68,7 +68,7 @@
   [GIDX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
 - Text List\
   [TELI](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
-- Render Primitive
+- Render Primitive\
   [PRIM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
 
 ## Resource Names and Resource IDs
