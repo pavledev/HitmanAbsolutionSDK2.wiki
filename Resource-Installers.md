@@ -1,3 +1,4 @@
+```
 TEMP -> runtime.entity ZTemplateInstaller::Install
 TBLU -> runtime.entity ZTemplateBlueprintInstaller::Install
 CPPT -> runtime.entity ZCppEntityTypeInstaller::Install
@@ -7,3 +8,4 @@ ASEB -> runtime.entity ZAspectEntityBlueprintInstaller::Install
 PRIM -> runtime.render ZRenderPrimitiveInstaller::Install
 TEXT -> runtime.render ZRenderTextureInstaller::Install
 BORG -> runtime.animation ZAnimationBoneDataInstaller::Install
+```
