@@ -67,6 +67,10 @@
   - BINK\
     [pc_binkvid](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/BINK)
 
+- Materials
+  - Render Material Effect\
+    [MATE](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Material-Effect)
+
 - Global Resource Index\
   [GIDX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
 - Text List\
