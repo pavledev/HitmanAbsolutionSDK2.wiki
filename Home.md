@@ -77,6 +77,8 @@
   [TELI](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
 - Render Primitive\
   [PRIM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
+- Chart Type\
+  [ChrT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Chart-Type)
 
 ## Resource Names and Resource IDs
 - [Hash List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
