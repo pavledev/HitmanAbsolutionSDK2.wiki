@@ -2,9 +2,8 @@
 struct ChartType
 {
     unsigned int entryCount;
-    void* referenceIndices;
-    unsigned int randomNumber; //It's offset is used for calculating offset of last animation name
-    void* animationNameOffsets;
-    void* names;
+    std::vector<unsigned int> referenceIndices;
+    std::vector<unsigned int> animationNameOffsets;
+    std::vector<std::string> names;
 };
 ```
