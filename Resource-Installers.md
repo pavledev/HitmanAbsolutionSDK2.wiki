@@ -12,4 +12,5 @@ CLOS -> runtime.physics ZClothInstaller::Install
 CLOT -> runtime.physics ZClothInstaller::Install
 CLOB -> runtime.physics ZClothInstaller::Install
 ChrT -> runtime.morpheme ZAnimationDatabaseInstaller::Install
+SWFF -> runtime.scaleform ZFlashMovieInstaller::Install
 ```
