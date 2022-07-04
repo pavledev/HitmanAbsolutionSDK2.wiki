@@ -79,6 +79,9 @@
   [PRIM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
 - Chart Type\
   [ChrT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Chart-Type)
+- Localization\
+  [LOCR](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)\
+  [LOCM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
 
 ## Resource Names and Resource IDs
 - [Hash List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
