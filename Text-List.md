@@ -1,7 +1,7 @@
 ```cpp
 struct STextListEntry
 {
-    int m_nKey;
+    int m_nKey; //key is CRC32 hash of some string
     int m_nLength;
     char m_aText[1];
 };
