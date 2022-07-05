@@ -14,4 +14,5 @@ CLOB -> runtime.physics ZClothInstaller::Install
 ChrT -> runtime.morpheme ZAnimationDatabaseInstaller::Install
 SWFF -> runtime.scaleform ZFlashMovieInstaller::Install
 FSBF -> runtime.sound ZWaveBankFSBInstaller::Install
+NMSH -> runtime.pathfinder ZNavmeshInstaller::Install
 ```
