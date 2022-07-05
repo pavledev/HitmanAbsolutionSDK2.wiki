@@ -82,6 +82,8 @@
 - Localization\
   [LOCR](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)\
   [LOCM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
+- Navmesh\
+  [NMSH](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
 
 ## Resource Names and Resource IDs
 - [Hash List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
