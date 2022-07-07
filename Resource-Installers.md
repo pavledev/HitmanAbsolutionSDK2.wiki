@@ -16,4 +16,5 @@ SWFF -> runtime.scaleform ZFlashMovieInstaller::Install
 FSBF -> runtime.sound ZWaveBankFSBInstaller::Install
 NMSH -> runtime.pathfinder ZNavmeshInstaller::Install
 WBFX -> runtime.sound ZWaveBankFXInstaller::Install
+SCDA -> runtime.scatterfoilage ZScatterDataInstaller::Install
 ```
