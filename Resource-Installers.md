@@ -18,4 +18,5 @@ NMSH -> runtime.pathfinder ZNavmeshInstaller::Install
 WBFX -> runtime.sound ZWaveBankFXInstaller::Install
 SCDA -> runtime.scatterfoilage ZScatterDataInstaller::Install
 SBPD -> runtime.sound ZSoundBlendContainerExternalParametersTypeInstaller::Install
+SBPB -> runtime.sound ZSoundBlendContainerExternalParametersBlueprintInstaller::Install
 ```
