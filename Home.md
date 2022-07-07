@@ -62,7 +62,7 @@
     [MUCB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
   - WaveBank\
     [WAVB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
-  - WaveBankFX\
+  - WaveBank FX\
     [WBFX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBankFX)
 
 - Video
@@ -86,7 +86,7 @@
   [LOCM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
 - Navmesh\
   [NMSH](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
-- ScatterData\
+- Scatter Data\
   [SCDA](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
 
 ## Resource Names and Resource IDs
