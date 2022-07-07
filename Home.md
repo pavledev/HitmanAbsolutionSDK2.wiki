@@ -86,6 +86,8 @@
   [LOCM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
 - Navmesh\
   [NMSH](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
+- ScatterData\
+  [SCDA](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
 
 ## Resource Names and Resource IDs
 - [Hash List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
