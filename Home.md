@@ -62,6 +62,8 @@
     [MUCB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
   - WaveBank\
     [WAVB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
+  - WaveBankFX\
+    [WBFX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBankFX)
 
 - Video
   - BINK\
