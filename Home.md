@@ -64,6 +64,7 @@
     [WAVB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
   - WaveBank FX\
     [WBFX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBankFX)
+  - SBPD
 
 - Video
   - BINK\
