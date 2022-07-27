@@ -5,32 +5,32 @@ Resource Library                                    RLIB      pc_resourcelib
 Header Library                                      HLIB      pc_headerlib
 Global Index                                        GIDX      pc_resourceidx
 ID Map                                              IMAP      pc_idmap
-Package List                                        PKGL
-Localization Resource                               LOCR
-Localization Multi Language Resource                LOCM
-Text List                                           TELI
-Bone Rig                                            BORG
-CPP Entity Type                                     CPPT
-CPP Entity Blueprint                                CBLU
-Aspect Entity Type                                  ASET
-Aspect Entity Blueprint                             ASEB
-Template Entity                                     TEMP
-Template Entity Blueprint                           TBLU
-Entity Resource                                     ERES
-Chart Type                                          ChrT
+Package List                                        PKGL      pc_packagelist
+Localization Resource                               LOCR      pc_localized-textlist, pc_localized-wavebank
+Localization Multi Language Resource                LOCM      pc_multilanguage-textlist
+Text List                                           TELI      pc_textlist
+Bone Rig                                            BORG      pc_bonerig
+CPP Entity Type                                     CPPT      pc_entitytype
+CPP Entity Blueprint                                CBLU      pc_entityblueprint
+Aspect Entity Type                                  ASET      pc_entitytype
+Aspect Entity Blueprint                             ASEB      pc_entityblueprint
+Template Entity                                     TEMP      pc_entitytemplate, pc_entitytype
+Template Entity Blueprint                           TBLU      pc_entityblueprint
+Entity Resource                                     ERES      pc_entityresource
+Chart Type                                          ChrT      pc_chartype
 Morpheme Runtime Network                            MRTN
 Morpheme Joint Bone Animation Data                  MJBA
 Morpheme Runtime Event Track                        MRTE
 Morpheme Runtime Rig                                MRTR
 FaceFX Actor                                        FXAC
 FaceFX AnimSet                                      FXAS
-Render Material Instance                            MATI
-Render Material Effect                              MATE
-Render Texture                                      TEXT
-Render Primitive                                    PRIM
+Render Material Instance                            MATI      pc_mi
+Render Material Effect                              MATE      pc_mate
+Render Texture                                      TEXT      pc_tex
+Render Primitive                                    PRIM      pc_prim
 Render Material Entity Type                         MATT
 Render Material Entity Blueprint                    MATB
-Video                                               VIDE
+Video                                               VIDE      pc_binkvid
 Wave Bank                                           WAVB
 FSBF
 FSBS
