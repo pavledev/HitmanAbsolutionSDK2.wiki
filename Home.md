@@ -8,7 +8,7 @@
 
 ## Resources
   - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
-  - Header\
+  - Header Library\
   [pc_headerlib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
 
   - Resource Data\
