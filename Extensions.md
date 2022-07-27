@@ -1,4 +1,4 @@
-Resource Type&emsp;Name Extension&emsp;PC Extension\
+Resource Type&emsp;&emsp;Name Extension&emsp;PC Extension\
 --------------------------------------------\
 Resource Library&emsp;RLIB      pc_resourcelib\
 Header Library     HLIB      pc_headerlib\
