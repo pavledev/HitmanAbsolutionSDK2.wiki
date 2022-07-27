@@ -49,7 +49,7 @@ SWFF
 GFXF
 Scatter Data                                        SCDA
 Scatter Texture                                     SCTX
-NMSH
+Navmesh                                             NMSH
 Reasoning Grid Resource                             AIRG
 Crowd Map Data Resource                             CRMD
 Compiled Behavior Tree Resource                     AIBZ
