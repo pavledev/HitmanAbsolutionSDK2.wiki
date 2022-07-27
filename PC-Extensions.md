@@ -1,4 +1,4 @@
-.pc_textlist TELI
+.pc_textlist TELI\
 .pc_tex TEXT
 .pc_rtr
 .pc_rtn
