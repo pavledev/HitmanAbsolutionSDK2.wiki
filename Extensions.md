@@ -1,5 +1,5 @@
 ```
-Resource Type Name                                  Extension PC Extension                                         Resource Installer Count
+Resource Type Name                                  Extension PC Extension                              Resource Installer Count
 ------------------------------------------------------------------------------------
 Resource Library                                    RLIB      pc_resourcelib
 Header Library                                      HLIB      pc_headerlib
