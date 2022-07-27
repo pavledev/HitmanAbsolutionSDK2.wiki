@@ -18,10 +18,10 @@ Template Entity                                     TEMP      pc_entitytemplate,
 Template Entity Blueprint                           TBLU      pc_entityblueprint
 Entity Resource                                     ERES      pc_entityresource
 Chart Type                                          ChrT      pc_chartype
-Morpheme Runtime Network                            MRTN
-Morpheme Joint Bone Animation Data                  MJBA
-Morpheme Runtime Event Track                        MRTE
-Morpheme Runtime Rig                                MRTR
+Morpheme Runtime Network                            MRTN      pc_rtn
+Morpheme Joint Bone Animation Data                  MJBA      pc_animation
+Morpheme Runtime Event Track                        MRTE      pc_rtet
+Morpheme Runtime Rig                                MRTR      pc_rtr
 FaceFX Actor                                        FXAC
 FaceFX AnimSet                                      FXAS
 Render Material Instance                            MATI      pc_mi
