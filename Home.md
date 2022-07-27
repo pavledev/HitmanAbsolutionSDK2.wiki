@@ -67,19 +67,17 @@
 
 - Global Resource Index\
   [GIDX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
-- Text List\
+- [Text List\
   [TELI](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
-- Render Primitive\
+- [Render Primitive\
   [PRIM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
-- Chart Type\
+- [Chart Type\
   [ChrT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Chart-Type)
-- Localization\
+- [Localization\
   [LOCR](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)\
   [LOCM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
-- Navmesh\
-  [NMSH](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
-- Scatter Data\
-  [SCDA](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
+- [Navmesh (NMSH)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
+- [Scatter Data (SCDA)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
 
 ## Resource Names and Resource IDs
 - [Hash List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
