@@ -1,6 +1,6 @@
 Resource Type Name Extension PC Extension\
 --------------------------------------------\
-Resource Library\tRLIB      pc_resourcelib\
+Resource Library&emsp;RLIB      pc_resourcelib\
 Header Library     HLIB      pc_headerlib\
 Global Index       GIDX      
 IMAP
