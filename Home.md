@@ -10,7 +10,7 @@
   - [Assembly Paths](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
   - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
   - [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
-  - [Runtime Resource IDs)[https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Runtime-Resource-IDs]
+  - [Runtime Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Runtime-Resource-IDs)
 
 ## Resource Structures
 - [Header Library (HLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
