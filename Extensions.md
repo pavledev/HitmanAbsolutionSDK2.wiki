@@ -41,9 +41,9 @@ Music Composition Type                              MUCT
 Music Composition Blueprint                         MUCB
 Sound Blend Container External Parameters Type      SBPD
 Sound Blend Container External Parameters Blueprint SBPB
-CLOS
-CLOT
-CLOB
+Cloth Resource                                      CLOS
+Fabric Resource Entity Type                         CLOT
+Fabric Resource Entity Blueprint                    CLOB
 ALOC
 SWFF
 GFXF
