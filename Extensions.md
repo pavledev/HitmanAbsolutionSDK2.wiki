@@ -1,8 +1,8 @@
 Resource Type&emsp;&emsp;Name Extension&emsp;PC Extension\
 --------------------------------------------\
-Resource Library&emsp;RLIB      pc_resourcelib\
-Header Library     HLIB      pc_headerlib\
-Global Index       GIDX      
+Resource Library&emsp;RLIB&emsp;pc_resourcelib\
+Header Library&emsp;HLIB&emsp;pc_headerlib\
+Global Index&emsp;GIDX      
 IMAP
 PKGL
 LOCR
