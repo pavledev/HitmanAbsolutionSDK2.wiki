@@ -51,9 +51,9 @@ SCDA
 SCTX
 NMSH
 AIRG
-CRMD
-AIBZ
-AIBX
-AIBB
-CONT
+Crowd Map Data Resource                             CRMD
+Compiled Behavior Tree Resource                     AIBZ
+Behavior Tree Entity Type                           AIBX
+Behavior Tree Entity Blueprint                      AIBB
+Contract File                                       CONT
 ```
