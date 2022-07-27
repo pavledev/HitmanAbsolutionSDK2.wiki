@@ -2,6 +2,6 @@
 struct PCBinkVid
 {
     SResourceHeaderHeader header;
-    void* binkData;
+    TArray<unsigned char> binkData;
 };
 ```
