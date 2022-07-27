@@ -34,14 +34,14 @@ Video                                               VIDE      pc_binkvid
 Wave Bank                                           WAVB      pc_wavebank
 FSBF                                                          pc_fsb
 FSBS                                                          pc_fsb
-FSBM                                                          pc_fsbm
+Music Segment                                       FSBM      pc_fsbm
 Wave Bank FX                                        WBFX      pc_wavebankfx
 Sound Definitions                                   SDEF      pc_sdefs
 Music Composition                                   MUSC      pc_musiccomp
 Music Composition Type                              MUCT
 Music Composition Blueprint                         MUCB
-Sound Blend Container External Parameters Type      SBPD
-Sound Blend Container External Parameters Blueprint SBPB
+Sound Blend Container External Parameters Type      SBPD      pc_entitytype
+Sound Blend Container External Parameters Blueprint SBPB      pc_entityblueprint
 Cloth Resource                                      CLOS
 Fabric Resource Entity Type                         CLOT
 Fabric Resource Entity Blueprint                    CLOB
