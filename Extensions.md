@@ -49,8 +49,8 @@ Flash Movie                                         SWFF
 GFX Movie                                           GFXF
 Scatter Data                                        SCDA
 Scatter Texture                                     SCTX
-Navmesh                                             NMSH
-Reasoning Grid Resource                             AIRG
+Navmesh                                             NMSH      pc_nmsh
+Reasoning Grid Resource                             AIRG      pc_airg
 Crowd Map Data Resource                             CRMD
 Compiled Behavior Tree Resource                     AIBZ
 Behavior Tree Entity Type                           AIBX
