@@ -56,4 +56,5 @@ Compiled Behavior Tree Resource                     AIBZ
 Behavior Tree Entity Type                           AIBX
 Behavior Tree Entity Blueprint                      AIBB
 Contract File                                       CONT
+Resource ID Collection                              RESC
 ```
