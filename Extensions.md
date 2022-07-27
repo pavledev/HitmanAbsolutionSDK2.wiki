@@ -22,16 +22,16 @@ Morpheme Runtime Network             MRTN
 Morpheme Joint Bone Animation Data   MJBA
 Morpheme Runtime Event Track         MRTE
 Morpheme Runtime Rig                 MRTR
-FXAC
-FXAS
-MATI
-MATE
-TEXT
-PRIM
-MATT
-MATB
-VIDE
-WAVB
+FaceFX Actor                         FXAC
+FaceFX AnimSet                       FXAS
+Render Material Instance             MATI
+Render Material Effect               MATE
+Render Texture                       TEXT
+Render Primitive                     PRIM
+Render Material Entity Type          MATT
+Render Material Entity Blueprint     MATB
+Video                                VIDE
+Wave Bank                            WAVB
 FSBF
 FSBS
 WBFX
