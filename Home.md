@@ -30,34 +30,30 @@
   - [CPP Entity Blueprint (CBLU)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
 
 - Behavior Tree
-  - Behavior Tree Entity Blueprint (AIBB)(https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
+  - [Behavior Tree Entity Blueprint (AIBB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
 
 - Crowd
-  - Crowd Map Data (pc_crmd)\
-    [CRMD](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
+  - [Crowd Map Data (CRMD)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
 
 - Texture
-  - Render Texture (pc_tex)\
-    [TEXT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
+  - [Render Texture (TEXT)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Texture)
 
 - Scaleform
-  - SWFF\
-    [SWFF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/SWFF)
-  - GFXF\
-    [GFXF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
+  - [Flash Movie (SWFF)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/SWFF)
+  - [GFX Movie (GFXF)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
 
 - Audio
-  - FSBF\
+  - [FSBF\
     [FSBF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBF)
-  - FSBM\
+  - [FSBM\
     [FSBM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
-  - FSBS\
+  - [FSBS\
     [FSBS](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBS)
-  - Music Composition Blueprint\
+  - [Music Composition Blueprint\
     [MUCB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
-  - WaveBank\
+  - [WaveBank\
     [WAVB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
-  - WaveBank FX\
+  - [WaveBank FX\
     [WBFX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBankFX)
   - SBPD
 
