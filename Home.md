@@ -6,7 +6,7 @@
   - [runtime.entity.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime.entity.dll)
   - [runtime_physics_physx.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime_physics_physx.dll)
 
-## Resources
+## Resources Info
   - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
   - Header Library\
   [pc_headerlib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
@@ -22,7 +22,7 @@
   - Resource Installers\
   [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
 
-## File Formats
+## Resource Structures
 - Template
   - Template Entity (pc_entitytemplate)\
     [TEMP](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
