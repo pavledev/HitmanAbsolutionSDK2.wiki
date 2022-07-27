@@ -55,7 +55,7 @@ Reasoning Grid Resource                             AIRG      pc_airg
 Crowd Map Data Resource                             CRMD      pc_crmd
 Compiled Behavior Tree Resource                     AIBZ      pc_aibz
 Behavior Tree Entity Type                           AIBX      pc_entitytype
-Behavior Tree Entity Blueprint                      AIBB
+Behavior Tree Entity Blueprint                      AIBB      pc_entityblueprint
 Contract File                                       CONT
 Resource ID Collection                              RESC
 ```
