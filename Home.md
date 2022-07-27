@@ -63,9 +63,6 @@
 - [Library Resource Name Hashing](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Library-Resource-Name-Hashing)
 - [Non Library Resource Name Hashing](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Non-Library-Resource-Name-Hashing)
 
-## Resource Extensions
-- [List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Extensions)
-
 ## HUD
 - [Create Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Create-Text)
 - [Remove Text](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Remove-Text)
