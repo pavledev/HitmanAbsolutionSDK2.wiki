@@ -59,15 +59,6 @@
 - [Navmesh (NMSH)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
 - [Scatter Data (SCDA)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
 
-## Resource Names and Resource IDs
-- [Hash List](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
-- [Outfit Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Resource-IDs)
-- [Outfit Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Outfit-Names)
-- [Item Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Resource-IDs)
-- [Item Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Item-Names)
-- [Weapon Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Resource-IDs)
-- [Weapon Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Weapon-Names)
-
 ## Resource Name Hashing (MD5)
 - [Library Resource Name Hashing](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Library-Resource-Name-Hashing)
 - [Non Library Resource Name Hashing](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Non-Library-Resource-Name-Hashing)
