@@ -7,6 +7,7 @@
   - [runtime_physics_physx.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime_physics_physx.dll)
 
 ## Resources Info
+  - [Assembly Paths](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
   - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
   - [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
 
