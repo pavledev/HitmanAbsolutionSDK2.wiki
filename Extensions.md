@@ -1,4 +1,5 @@
-Resource Type&emsp;&emsp;Name Extension&emsp;PC Extension\
+```
+Resource Type    Name Extension&emsp;PC Extension\
 --------------------------------------------\
 Resource Library&emsp;RLIB&emsp;pc_resourcelib\
 Header Library&emsp;&emsp;HLIB&emsp;&emsp;pc_headerlib\
@@ -55,3 +56,4 @@ AIBZ
 AIBX
 AIBB
 CONT
+```
