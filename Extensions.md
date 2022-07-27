@@ -1,9 +1,9 @@
 ```
-Resource Type Name                                  Extension PC Extension                                                   Resource Installer Count
----------------------------------------------------------------------------------------------------------------------------------
-Resource Library (ZResourceLibraryInstaller)                                    RLIB      pc_resourcelib                                                 
-Header Library                                      HLIB      pc_headerlib                                                   ZHeaderLibraryInstaller
-Global Index                                        GIDX      pc_resourceidx                                                ZGlobalResourceIndexInstaller
+Resource Type Name                                  Extension PC Extension                                                 
+-----------------------------------------------------------------------------------------------------------------------------
+Resource Library                                    RLIB      pc_resourcelib                                             
+Header Library                                      HLIB      pc_headerlib                                                   
+Global Index                                        GIDX      pc_resourceidx                                                
 ID Map                                              IMAP      pc_idmap
 Package List                                        PKGL      pc_packagelist
 Localization Resource                               LOCR      pc_localized-textlist, pc_localized-wavebank, pc_localized-swf
