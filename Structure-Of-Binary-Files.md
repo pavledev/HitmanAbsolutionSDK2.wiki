@@ -1,10 +1,10 @@
 ```cpp
-struct BinaryDataHeader
+struct BinaryBulkDataHeader
 {
     string magic; //BIN2 (PC) and BIN1 (XBOX, PS3 and PS4)
     Flags flags;
     unsigned char alignment;
-    unsigned char sectionsCount;
+    unsigned char numberOfCustomDataSections;
     unsigned char unused_byte;
     unsigned char dataLength0;
     unsigned char dataLength1;
@@ -17,8 +17,20 @@ struct BinaryDataHeader
 
 struct Resource
 {
-    BinaryDataHeader binaryDataHeader;
-    void* data;
-    map<SCustomSectionHeader, void*> sections;
+    BinaryBulkDataHeader binaryBulkDataHeader;
+    TArray<unsigned char> dataSection;
+    TArray<CustomDataSection> sections;
+};
+
+struct CustomDataSection
+{
+    SCustomSectionHeader customSectionHeader;
+    TArray<unsigned char> customSectionData;
+};
+
+struct SCustomSectionHeader
+{
+    unsigned int guid;
+    unsigned int length;
 };
 ```
