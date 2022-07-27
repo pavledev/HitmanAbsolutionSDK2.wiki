@@ -1,27 +1,27 @@
 ```
-Resource Type    Name Extension&emsp;PC Extension\
---------------------------------------------\
-Resource Library&emsp;RLIB&emsp;pc_resourcelib\
-Header Library&emsp;&emsp;HLIB&emsp;&emsp;pc_headerlib\
-Global Index&emsp;GIDX      
-IMAP
-PKGL
-LOCR
-LOCM
-TELI
-BORG
-CPPT
-CBLU
-ASET
-ASEB
-TEMP
-TBLU
-ERES
-ChrT
-MRTN
-MJBA
-MRTE
-MRTR
+Resource Type Name                   Extension PC Extension Resource Installer Count
+------------------------------------------------------------------------------------
+Resource Library                     RLIB      pc_resourcelib
+Header Library                       HLIB      pc_headerlib
+Global Index                         GIDX  
+ID Map                               IMAP
+Package List                         PKGL
+Localization Resource                LOCR
+Localization Multi Language Resource LOCM
+Text List                            TELI
+Bone Rig                             BORG
+CPP Entity Type                      CPPT
+CPP Entity Blueprint                 CBLU
+Aspect Entity Type                   ASET
+Aspect Entity Blueprint              ASEB
+Template Entity                      TEMP
+Template Entity Blueprint            TBLU
+Entity Resource                      ERES
+Chart Type                           ChrT
+Morpheme Runtime Network             MRTN
+Morpheme Joint Bone Animation Data   MJBA
+Morpheme Runtime Event Track         MRTE
+Morpheme Runtime Rig                 MRTR
 FXAC
 FXAS
 MATI
