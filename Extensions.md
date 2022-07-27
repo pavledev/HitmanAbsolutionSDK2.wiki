@@ -1,7 +1,8 @@
-Resource Type    Name Extension PC Extension
-Resource Library RLIB pc_resourcelib
-HLIB
-GIDX
+Resource Type Name Extension PC Extension\
+--------------------------------------------\
+Resource Library   RLIB      pc_resourcelib\
+Header Library     HLIB      pc_headerlib\
+Global Index       GIDX      
 IMAP
 PKGL
 LOCR
