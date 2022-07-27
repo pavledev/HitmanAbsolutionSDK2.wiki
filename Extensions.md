@@ -34,6 +34,7 @@ Video                                               VIDE      pc_binkvid
 Wave Bank                                           WAVB
 FSBF
 FSBS
+FSBM                                                          pc_fsbm
 Wave Bank FX                                        WBFX
 Sound Definitions                                   SDEF      pc_sdefs
 Music Composition                                   MUSC
