@@ -30,8 +30,7 @@
   - [CPP Entity Blueprint (CBLU)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
 
 - Behavior Tree
-  - Behavior Tree Entity Blueprint\
-    [AIBB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
+  - Behavior Tree Entity Blueprint (AIBB)(https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
 
 - Crowd
   - Crowd Map Data (pc_crmd)\
