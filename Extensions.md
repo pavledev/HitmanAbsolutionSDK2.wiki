@@ -44,7 +44,7 @@ Sound Blend Container External Parameters Blueprint SBPB
 Cloth Resource                                      CLOS
 Fabric Resource Entity Type                         CLOT
 Fabric Resource Entity Blueprint                    CLOB
-ALOC
+Physics                                             ALOC
 SWFF
 GFXF
 Scatter Data                                        SCDA
