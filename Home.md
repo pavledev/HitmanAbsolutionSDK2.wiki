@@ -7,7 +7,7 @@
   - [runtime_physics_physx.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime_physics_physx.dll)
 
 ## Resources
-  - File Formats(https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
+  - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
   - Header\
   [pc_headerlib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
 
