@@ -1,10 +1,10 @@
 ```
-Resource Type Name                                  Extension PC Extension Resource Installer Count
+Resource Type Name                                  Extension PC Extension                                         Resource Installer Count
 ------------------------------------------------------------------------------------
 Resource Library                                    RLIB      pc_resourcelib
 Header Library                                      HLIB      pc_headerlib
-Global Index                                        GIDX  
-ID Map                                              IMAP
+Global Index                                        GIDX      pc_resourceidx
+ID Map                                              IMAP      pc_idmap
 Package List                                        PKGL
 Localization Resource                               LOCR
 Localization Multi Language Resource                LOCM
