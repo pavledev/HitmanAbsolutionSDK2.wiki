@@ -43,19 +43,12 @@
   - [GFX Movie (GFXF)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/GFXF)
 
 - Audio
-  - [FSBF\
-    [FSBF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBF)
-  - [FSBM\
-    [FSBM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
-  - [FSBS\
-    [FSBS](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBS)
-  - [Music Composition Blueprint\
-    [MUCB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
-  - [WaveBank\
-    [WAVB](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
-  - [WaveBank FX\
-    [WBFX](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBankFX)
-  - SBPD
+  - [FSBF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBF)
+  - [FSBM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
+  - [FSBS](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBS)
+  - [Music Composition Blueprint (MUCB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
+  - [WaveBank (WAVB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
+  - [WaveBank FX (WBFX)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBankFX)
 
 - Video
   - [Video (VIDE)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/BINK)
