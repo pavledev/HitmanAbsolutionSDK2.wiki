@@ -8,21 +8,14 @@
 
 ## Resources Info
   - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
-  - Header Library\
-  [pc_headerlib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
-
-  - Resource Data\
-  [pc_resourcelib](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_RESOURCELIB-Format)
-
-  - Package List\
-  [pc_packagelist](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
-
-  - [Structure of Serialized Binary Resources](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-of-Serialized-Binary-Resources)
-
   - Resource Installers\
   [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
 
 ## Resource Structures
+- [Header Library (HLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
+- [Resource Library (RLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_RESOURCELIB-Format)
+- [Package List (PKGL)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
+- [Structure of Serialized Binary Resources](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-of-Serialized-Binary-Resources)
 - Templates
   - [Template Entity (TEMP)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
   - [Template Entity Blueprint (TBLU)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity-Blueprint)
