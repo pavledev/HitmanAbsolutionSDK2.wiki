@@ -6,13 +6,13 @@ Header Library Hash:
 [[assembly:/Common/PC.layoutconfig].pc_layoutdef](assembly:/scenes/l01/l01_main.entity).pc_headerlib
 0x00985D5C975B2115
 
-Resource Library:
+Resource Library Hash:
 First half is replaced with 0x40000000
 
 [[assembly:/common/pc.layoutconfig].pc_layoutdef](1000).pc_resourcelib
 0x40000000A45DBE71
 
-Resource:
+Resource Hash:
 First half is indexInLibrary & 0xFFFFFF | 0x80000000;
 Second half of runtime resource id is second half of hash for resource library in which resource is located
 
