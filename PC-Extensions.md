@@ -1,47 +1,41 @@
-.pc_wem                  
-.pc_animset              
-.pc_sweettext            
-.pc_sweetline            
-.pc_entitytype           
-.pc_entityblueprint      
-.pc_tex                  
-.pc_mipblock1            
-.pc_prim                 
-.pc_wwisebank            
-.pc_coll                 
-.pc_wwisebankfx          
-.pc_animation            
-.pc_localized-textlist   
-.pc_mi                   
-.pc_atmd                 
-.pc_entitytemplate       
-.pc_bonerig              
-.pc_rtn                  
-.pc_weightedprim         
-.pc_mate                 
-.pc_linkedprim           
-.pc_entityresource       
-.pc_asva                 
-.pc_textlist             
-.pc_gfx                  
-.pc_scatterdata          
-.pc_rtr                  
-.pc_json                 
-.pc_navp                 
-.pc_bonemask             
-.pc_multilanguage-textlist
-.pc_sdefs                
-.pc_airg                 
-.pc_swf                  
-.pc_worldmapmeta         
-.pc_crmd                 
-.pc_gfxv                 
-.pc_physsys              
-.pc_hik                  
-.txt                     
-.bat                     
-.pc_facefx               
-.packagedefinition       
-.pc_repo                 
-.pc_aibz                 
-.pc_resourceidx
+.pc_textlist TELI
+.pc_tex TEXT
+.pc_rtr
+.pc_rtn
+.pc_prim PRIM
+.pc_mate MATE
+.pc_mi MATI
+.pc_multilanguage-textlist LOCM
+.pc_entityblueprint TBLU
+.pc_entitytype TEMP
+.pc_fsb
+.pc_wavebank
+.pc_entitytemplate TEMP
+.pc_entityresource ERES
+.pc_localized-textlist LOCR
+.pc_gfx GFXF
+.pc_swf SWFF
+.pc_resourceidx GIFX
+.pc_wavebankfx
+.pc_animset
+.pc_facefx
+.pc_aibz
+.pc_sdefs
+.pc_localized-wavebank
+.pc_rtet
+.pc_animation
+.pc_chartype
+.pc_coll
+.pc_bonerig BORG
+.pc_linkedprim PRIM
+.pc_localized-swf
+.pc_musiccomp
+.pc_cwb
+.pc_weightedprim PRIM
+.pc_fsbm FSBM
+.pc_scatterdata
+.pc_nmsh
+.pc_airg AIRG
+.pc_crmd
+.pc_binkvid
+.pc_multilanguage-swf
