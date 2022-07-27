@@ -68,7 +68,7 @@
 - [Render Primitive (PRIM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
 - [Chart Type (ChrT)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Chart-Type)
 - Localization\
-  - [Localization Resource (LOCR)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)\
+  - [Localization Resource (LOCR)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)
   - [Localization Multi Language Resource (LOCM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
 - [Navmesh (NMSH)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
 - [Scatter Data (SCDA)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
