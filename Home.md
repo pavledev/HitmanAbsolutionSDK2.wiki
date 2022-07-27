@@ -23,11 +23,10 @@
   [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
 
 ## Resource Structures
-- Template
-  - Template Entity (pc_entitytemplate)\
-    [TEMP](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
-  - Template Entity Blueprint (pc_entityblueprint)\
-    [TBLU](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity-Blueprint)
+- Templates
+  - [Template Entity (TEMP)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
+  - Template Entity Blueprint (TBLU)(https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity-Blueprint)
+    [TBLU]
   - CPP Entity (pc_entitytype)\
     [CPPT](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
   - CPP Entity Blueprint (pc_entityblueprint)\
