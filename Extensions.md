@@ -45,8 +45,8 @@ Cloth Resource                                      CLOS
 Fabric Resource Entity Type                         CLOT
 Fabric Resource Entity Blueprint                    CLOB
 Physics                                             ALOC
-SWFF
-GFXF
+Flash Movie                                         SWFF
+GFX Movie                                           GFXF
 Scatter Data                                        SCDA
 Scatter Texture                                     SCTX
 Navmesh                                             NMSH
