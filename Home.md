@@ -69,7 +69,7 @@
 - [Text List (TELI)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
 - [Render Primitive (PRIM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
 - [Chart Type (ChrT)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Chart-Type)
-- [Localization\
+- Localization\
   [LOCR](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)\
   [LOCM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
 - [Navmesh (NMSH)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
