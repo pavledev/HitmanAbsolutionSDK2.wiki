@@ -58,20 +58,18 @@
   - SBPD
 
 - Video
-  - BINK\
-    [pc_binkvid](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/BINK)
+  - [Video (VIDE)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/BINK)
 
 - Materials
-  - Render Material Effect\
-    [MATE](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Material-Effect)
+  - [Render Material Effect (MATE)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Material-Effect)
 
 - [Global Resource Index (GIDX)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
 - [Text List (TELI)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
 - [Render Primitive (PRIM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
 - [Chart Type (ChrT)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Chart-Type)
 - Localization\
-  [LOCR](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)\
-  [LOCM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
+  [Localization Resource (LOCR)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)\
+  [Localization Multi Language Resource (LOCM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
 - [Navmesh (NMSH)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
 - [Scatter Data (SCDA)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
 
