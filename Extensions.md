@@ -47,10 +47,10 @@ Fabric Resource Entity Blueprint                    CLOB
 ALOC
 SWFF
 GFXF
-SCDA
-SCTX
+Scatter Data                                        SCDA
+Scatter Texture                                     SCTX
 NMSH
-AIRG
+Reasoning Grid Resource                             AIRG
 Crowd Map Data Resource                             CRMD
 Compiled Behavior Tree Resource                     AIBZ
 Behavior Tree Entity Type                           AIBX
