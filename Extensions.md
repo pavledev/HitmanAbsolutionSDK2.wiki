@@ -6,7 +6,7 @@ Header Library                                      HLIB      pc_headerlib
 Global Index                                        GIDX      pc_resourceidx
 ID Map                                              IMAP      pc_idmap
 Package List                                        PKGL      pc_packagelist
-Localization Resource                               LOCR      pc_localized-textlist, pc_localized-wavebank
+Localization Resource                               LOCR      pc_localized-textlist, pc_localized-wavebank, pc_localized-swf
 Localization Multi Language Resource                LOCM      pc_multilanguage-textlist
 Text List                                           TELI      pc_textlist
 Bone Rig                                            BORG      pc_bonerig
