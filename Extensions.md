@@ -27,7 +27,7 @@ FaceFX AnimSet                                      FXAS
 Render Material Instance                            MATI      pc_mi
 Render Material Effect                              MATE      pc_mate
 Render Texture                                      TEXT      pc_tex
-Render Primitive                                    PRIM      pc_prim
+Render Primitive                                    PRIM      pc_prim, pc_linkedprim, pc_weightedprim
 Render Material Entity Type                         MATT
 Render Material Entity Blueprint                    MATB
 Video                                               VIDE      pc_binkvid
@@ -35,7 +35,7 @@ Wave Bank                                           WAVB
 FSBF
 FSBS
 Wave Bank FX                                        WBFX
-Sound Definitions                                   SDEF
+Sound Definitions                                   SDEF      pc_sdefs
 Music Composition                                   MUSC
 Music Composition Type                              MUCT
 Music Composition Blueprint                         MUCB
@@ -52,7 +52,7 @@ Scatter Texture                                     SCTX
 Navmesh                                             NMSH      pc_nmsh
 Reasoning Grid Resource                             AIRG      pc_airg
 Crowd Map Data Resource                             CRMD
-Compiled Behavior Tree Resource                     AIBZ
+Compiled Behavior Tree Resource                     AIBZ      pc_aibz
 Behavior Tree Entity Type                           AIBX
 Behavior Tree Entity Blueprint                      AIBB
 Contract File                                       CONT
