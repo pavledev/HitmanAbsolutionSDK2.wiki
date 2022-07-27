@@ -32,8 +32,8 @@ Render Material Entity Type                         MATT      pc_entitytype
 Render Material Entity Blueprint                    MATB      pc_entityblueprint
 Video                                               VIDE      pc_binkvid
 Wave Bank                                           WAVB      pc_wavebank
-                                                    FSBF      pc_fsb
-                                                    FSBS      pc_fsb
+FSB                                                 FSBF      pc_fsb
+FSB                                                 FSBS      pc_fsb
 FSB Music Segment                                   FSBM      pc_fsbm
 Wave Bank FX                                        WBFX      pc_wavebankfx
 Sound Definitions                                   SDEF      pc_sdefs
