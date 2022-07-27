@@ -1,7 +1,7 @@
 Resource Type&emsp;&emsp;Name Extension&emsp;PC Extension\
 --------------------------------------------\
 Resource Library&emsp;RLIB&emsp;pc_resourcelib\
-Header Library&emsp&emsp;;HLIB&emsp;&emsp;pc_headerlib\
+Header Library&emsp;&emsp;HLIB&emsp;&emsp;pc_headerlib\
 Global Index&emsp;GIDX      
 IMAP
 PKGL
