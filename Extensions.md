@@ -28,16 +28,16 @@ Render Material Instance                            MATI      pc_mi
 Render Material Effect                              MATE      pc_mate
 Render Texture                                      TEXT      pc_tex
 Render Primitive                                    PRIM      pc_prim, pc_linkedprim, pc_weightedprim
-Render Material Entity Type                         MATT
-Render Material Entity Blueprint                    MATB
+Render Material Entity Type                         MATT      pc_entitytype
+Render Material Entity Blueprint                    MATB      pc_entityblueprint
 Video                                               VIDE      pc_binkvid
-Wave Bank                                           WAVB
-FSBF
-FSBS
+Wave Bank                                           WAVB      pc_wavebank
+FSBF                                                          pc_fsb
+FSBS                                                          pc_fsb
 FSBM                                                          pc_fsbm
-Wave Bank FX                                        WBFX
+Wave Bank FX                                        WBFX      pc_wavebankfx
 Sound Definitions                                   SDEF      pc_sdefs
-Music Composition                                   MUSC
+Music Composition                                   MUSC      pc_musiccomp
 Music Composition Type                              MUCT
 Music Composition Blueprint                         MUCB
 Sound Blend Container External Parameters Type      SBPD
@@ -45,9 +45,9 @@ Sound Blend Container External Parameters Blueprint SBPB
 Cloth Resource                                      CLOS
 Fabric Resource Entity Type                         CLOT
 Fabric Resource Entity Blueprint                    CLOB
-Physics                                             ALOC
+Physics                                             ALOC      pc_coll
 Flash Movie                                         SWFF
-GFX Movie                                           GFXF
+GFX Movie                                           GFXF      pc_gfx
 Scatter Data                                        SCDA
 Scatter Texture                                     SCTX
 Navmesh                                             NMSH      pc_nmsh
