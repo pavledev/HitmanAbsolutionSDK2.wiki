@@ -26,7 +26,7 @@
 - Templates
   - [Template Entity (TEMP)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
   - [Template Entity Blueprint (TBLU)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity-Blueprint)
-  - [CPP Entity (CPPT)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
+  - [CPP Entity Type (CPPT)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity)
   - [CPP Entity Blueprint (CBLU)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/CPP-Entity-Blueprint)
 
 - Behavior Tree
