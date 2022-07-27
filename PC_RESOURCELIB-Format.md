@@ -2,6 +2,6 @@
 struct SResourceLibrary
 {
     SResourceHeaderHeader header;
-    void* data;
+    TArray<TArray<unsigned char>> data;
 };
 ```
