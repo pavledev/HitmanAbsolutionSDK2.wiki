@@ -8,8 +8,7 @@
 
 ## Resources Info
   - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
-  - Resource Installers\
-  [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
+  - [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
 
 ## Resource Structures
 - [Header Library (HLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
