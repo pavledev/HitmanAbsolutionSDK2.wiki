@@ -1,7 +1,7 @@
 ```cpp
 struct BinaryDataHeader
 {
-    string magic; //BIN2 and BIN1
+    string magic; //BIN2 (PC) and BIN1 (XBOX, PS3 and PS4)
     Flags flags;
     unsigned char alignment;
     unsigned char sectionsCount;
