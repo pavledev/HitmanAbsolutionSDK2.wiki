@@ -44,8 +44,8 @@
 
 - Audio
   - [FSBF](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBF)
-  - [FSBM](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
   - [FSBS](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBS)
+  - [FSB Music Segment (FSBM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/FSBM)
   - [Music Composition Blueprint (MUCB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Music-Composition-Blueprint)
   - [WaveBank (WAVB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBank)
   - [WaveBank FX (WBFX)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/WaveBankFX)
