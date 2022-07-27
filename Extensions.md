@@ -52,7 +52,7 @@ Scatter Data                                        SCDA      pc_scatterdata
 Scatter Texture                                     SCTX
 Navmesh                                             NMSH      pc_nmsh
 Reasoning Grid Resource                             AIRG      pc_airg
-Crowd Map Data Resource                             CRMD
+Crowd Map Data Resource                             CRMD      pc_crmd
 Compiled Behavior Tree Resource                     AIBZ      pc_aibz
 Behavior Tree Entity Type                           AIBX      pc_entitytype
 Behavior Tree Entity Blueprint                      AIBB
