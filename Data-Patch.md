@@ -4,7 +4,7 @@ struct DataPatch
     unsigned int entryCount;
     TArray<SPatchFileData> patchFilesData;
     TArray<SPatchOperation> patchOperations;
-    TArray<TArray<unsigned char>> patchedData;
+    TArray<TArray<unsigned char>> patchedResourceData;
 };
 
 struct SPatchFileData
