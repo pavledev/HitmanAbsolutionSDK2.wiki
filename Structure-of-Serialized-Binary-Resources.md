@@ -11,15 +11,13 @@ struct BinaryBulkDataHeader
     unsigned char dataLength2;
     unsigned char dataLength3;
     int unused_dword;
-    void* data;
-    map<SCustomSectionHeader, void*> sections;
 };
 
 struct Resource
 {
     BinaryBulkDataHeader binaryBulkDataHeader;
     TArray<unsigned char> dataSection;
-    TArray<CustomDataSection> sections;
+    TArray<CustomDataSection> customDataSections;
 };
 
 struct CustomDataSection
