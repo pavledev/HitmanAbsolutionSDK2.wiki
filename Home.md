@@ -17,6 +17,7 @@
 - [Resource Library (RLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_RESOURCELIB-Format)
 - [Package List (PKGL)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
 - [Structure of Serialized Binary Resources (BIN1 and BIN2)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-of-Serialized-Binary-Resources)
+- [Data Patch](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Data-Patch)
 - Templates
   - [Template Entity (TEMP)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity)
   - [Template Entity Blueprint (TBLU)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Template-Entity-Blueprint)
