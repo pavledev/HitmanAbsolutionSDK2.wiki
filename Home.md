@@ -6,13 +6,13 @@
   - [runtime.entity.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime.entity.dll)
   - [runtime_physics_physx.dll](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Classes-for-runtime_physics_physx.dll)
 
-## Resources Info
+## Resources/Libraries Info
   - [Assembly Paths](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Hash-List)
   - [File Formats](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/File-Formats)
   - [Resource Installers](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Resource-Installers)
   - [Runtime Resource IDs](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Runtime-Resource-IDs)
 
-## Resource Structures
+## Resource/Libraries Structures
 - [Header Library (HLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
 - [Resource Library (RLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_RESOURCELIB-Format)
 - [Package List (PKGL)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
