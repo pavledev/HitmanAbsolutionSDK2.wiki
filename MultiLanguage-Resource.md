@@ -7,7 +7,7 @@ struct Entry
 
 struct MultiLanguageResource
 {
-    char localizationCategory;
+    char localizationCategory; //Always 1 because LOCM is referencing only TELI resources
     std::vector<Entry> entries;
 };
 ```
