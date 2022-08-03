@@ -7,7 +7,7 @@ struct Entry
 
 struct LocalizationResource
 {
-    char localizationCategory;
+    char localizationCategory; //0 when references are WAVB resources and 1 when references are TELI resources
     std::vector<Entry> entries;
 };
 ```
