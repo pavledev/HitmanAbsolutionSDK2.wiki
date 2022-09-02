@@ -9,11 +9,6 @@ namespace MR
 			unsigned char b[16];
 		};
 
-		struct NetworkHash
-		{
-			unsigned char b[16];
-		};
-
 		unsigned int m_numAnimations;
 		IAnimSource** m_animLibrary;
 		Rig* m_rig;
