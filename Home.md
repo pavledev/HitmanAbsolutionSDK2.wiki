@@ -51,6 +51,9 @@
 - Materials
   - [Render Material Effect (MATE)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Material-Effect)
 
+- Morpheme
+  - [Morpheme Runtime Network (MRTN)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Morpheme-Runtime-Network)
+
 - [Global Resource Index (GIDX)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
 - [Text List (TELI)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
 - [Render Primitive (PRIM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
