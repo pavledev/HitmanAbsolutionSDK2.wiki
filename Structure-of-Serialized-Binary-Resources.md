@@ -43,7 +43,7 @@ struct RebaseSection
 struct TypeIDData
 {
     unsigned int typeID;
-    unsigned int typesize;
+    unsigned int typeSize;
     unsigned int typeNameLength;
     ZString typeName;
 };
