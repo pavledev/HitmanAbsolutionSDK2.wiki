@@ -31,4 +31,38 @@ struct SCustomSectionHeader
     unsigned int guid;
     unsigned int length;
 };
+
+struct RebaseSection
+{
+    unsigned int guid;
+    unsigned int length;
+    unsigned int dataSectionOffsetCount;
+    TArray<unsigned int> dataSectionOffsets;
+};
+
+struct TypeIDData
+{
+    unsigned int typeID;
+    unsigned int typesize;
+    unsigned int typeNameLength;
+    ZString typeName;
+};
+
+struct TypeReindexingSection
+{
+    unsigned int guid;
+    unsigned int length;
+    unsigned int dataSectionOffsetCount;
+    TArray<unsigned int> dataSectionOffsets; //STypeID offsets
+    unsigned int typeNameCount;
+    TArray<TypeIDData> typeIDs;
+};
+
+struct RuntimeResourceIDReindexingSection
+{
+    unsigned int guid;
+    unsigned int length;
+    unsigned int dataSectionOffsetCount;
+    TArray<unsigned int> dataSectionOffsets; //ZRuntimeResourceID offsets
+}
 ```
