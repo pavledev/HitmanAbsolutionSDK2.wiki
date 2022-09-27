@@ -2,6 +2,6 @@
 struct IDMap
 {
     SResourceHeaderHeader resourceHeaderHeader;
-    TArray<ZString> entries; //Entry: |MD5 hash| resource id 
+    TArray<ZString> entries; //Entry format: |MD5 hash| resource id 
 };
 ```
