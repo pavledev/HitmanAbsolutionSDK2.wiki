@@ -15,6 +15,7 @@
 ## Resource/Libraries Structures
 - [Header Library (HLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_HEADERLIB-Format)
 - [Resource Library (RLIB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/PC_RESOURCELIB-Format)
+- [ID Map (IMAP)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ID-Map)
 - [Package List (PKGL)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Package-List)
 - [Structure of Serialized Binary Resources (BIN1 and BIN2)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Structure-of-Serialized-Binary-Resources)
 - [Data Patch](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Data-Patch)
