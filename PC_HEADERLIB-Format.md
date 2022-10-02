@@ -14,7 +14,6 @@ class HeaderLibrary
 /*
 * m_nSystemMemoryRequirement is -1 for headerlibs
 * m_nSystemMemoryRequirement is equal to size of data section for resources that have BIN2 header
-* and it's -1 for resources that don't have BIN2 header
 */
 struct SResourceHeaderHeader
 {
