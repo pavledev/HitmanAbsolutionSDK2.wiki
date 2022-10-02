@@ -17,7 +17,7 @@ struct SResourceHeaderHeader
     unsigned int m_nReferencesChunkSize;
     unsigned int m_nStatesChunkSize;
     unsigned int m_nDataSize;
-    unsigned int m_nSystemMemoryRequirement;
+    unsigned int m_nSystemMemoryRequirement; //It's equal to size of data section for resources that have BIN2 header and it's -1 for resource that don't have BIN2 header
     unsigned int m_nVideoMemoryRequirement;
 };
 
