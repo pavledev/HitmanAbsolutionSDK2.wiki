@@ -29,7 +29,7 @@ class SHeaderLibrary
 {
     TArray<SHeaderLibraryChunk> chunks;
     TArray<ZString> externalResourceIds;
-    long long ridSource;
+    long long ridSource; //Hash of source resource
 };
 
 struct SHeaderLibraryChunk
