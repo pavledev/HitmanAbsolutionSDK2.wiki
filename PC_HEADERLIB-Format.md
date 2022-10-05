@@ -34,14 +34,14 @@ class SHeaderLibrary
 
 struct SHeaderLibraryChunk
 {
-    ZString sLibraryID;
-    unsigned int nOffset;
+    ZString sLibraryID; //Resource id of header library chunk
+    unsigned int nOffset; //Start file position (always 0)
     char nFlags;
-    unsigned int localizationCategory;
+    unsigned int localizationCategory; //1 when chunk has TELI resources
     TArray<ZString> sLanguages;
     TArray<int> states;
-    TArray<TArray<unsigned char> > resourceHeaders;
-    TArray<unsigned int> ridMappingIndices;
-    TArray<unsigned long long> ridMappingIDs;
+    TArray<TArray<unsigned char> > resourceHeaders; //SResourceHeaderHeader and references chunk data of each resource
+    TArray<unsigned int> ridMappingIndices; //Resource indices
+    TArray<unsigned long long> ridMappingIDs; //Resource hashes
 };
 ```
