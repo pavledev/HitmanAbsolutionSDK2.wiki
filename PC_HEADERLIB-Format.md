@@ -40,7 +40,7 @@ struct SHeaderLibraryChunk
     unsigned int localizationCategory; //1 when chunk has TELI resources
     TArray<ZString> sLanguages;
     TArray<int> states;
-    TArray<TArray<unsigned char> > resourceHeaders; //SResourceHeaderHeader and references chunk data of each resource
+    TArray<TArray<unsigned char> > resourceHeaders; //SResourceHeaderHeader and references chunk data for each resource
     TArray<unsigned int> ridMappingIndices; //Resource indices
     TArray<unsigned long long> ridMappingIDs; //Resource hashes
 };
