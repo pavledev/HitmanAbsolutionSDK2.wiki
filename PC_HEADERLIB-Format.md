@@ -37,7 +37,7 @@ struct SHeaderLibraryChunk
     ZString sLibraryID; //Resource id of header library chunk
     unsigned int nOffset; //Start file position (always 0)
     char nFlags;
-    unsigned int localizationCategory; //1 when chunk has TELI resources
+    unsigned int localizationCategory; //1 when chunk has only TELI resources
     TArray<ZString> sLanguages;
     TArray<int> states;
     TArray<TArray<unsigned char> > resourceHeaders; //SResourceHeaderHeader and references chunk data for each resource
