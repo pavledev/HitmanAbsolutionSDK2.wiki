@@ -38,7 +38,7 @@ struct SHeaderLibraryChunk
     unsigned int nOffset; //Start file position (always 0)
     char nFlags; //Values from anonymous enum in ZResourceLibraryInfo (GLOBAL, NON_STREAMED, MEDIA_STREAMED, INIT_LIBRARY, DYNAMIC)
     unsigned int localizationCategory; //1 when chunk has only TELI resources
-    TArray<ZString> sLanguages; //en, fr, it, de, es, ru, pl, ja, tr or all
+    TArray<ZString> sLanguages; //en, fr, it, de, es, ru, pl, ja, tr, all
     TArray<int> states;
     TArray<TArray<unsigned char> > resourceHeaders; //SResourceHeaderHeader and references chunk data for each resource
     TArray<unsigned int> ridMappingIndices; //Resource indices
