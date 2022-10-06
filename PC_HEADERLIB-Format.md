@@ -39,7 +39,7 @@ struct SHeaderLibraryChunk
     char nFlags; //Values from anonymous enum in ZResourceLibraryInfo (GLOBAL, NON_STREAMED, MEDIA_STREAMED, INIT_LIBRARY, DYNAMIC)
     unsigned int localizationCategory; //1 when chunk has only TELI resources
     TArray<ZString> sLanguages; //en, fr, it, de, es, ru, pl, ja, tr, all
-    TArray<int> states;
+    TArray<int> states; //Streaming states (streaming state determines in which check point will resources of chunk be loaded)
     TArray<TArray<unsigned char> > resourceHeaders; //SResourceHeaderHeader and references chunk data for each resource
     TArray<unsigned int> ridMappingIndices; //Resource indices
     TArray<unsigned long long> ridMappingIDs; //Resource hashes
