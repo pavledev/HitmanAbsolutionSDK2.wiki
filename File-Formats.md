@@ -1,5 +1,5 @@
 ```
-Resource Type Name                                  Extension PC Extension                                                 
+Resource Type Name                                  Extension Extension                                                 
 -----------------------------------------------------------------------------------------------------------------------------
 Resource Library                                    RLIB      pc_resourcelib                                             
 Header Library                                      HLIB      pc_headerlib                                                   
@@ -61,4 +61,5 @@ Resource ID Collection                              RESC
 Layout Def                                                    pc_layoutdef
 Resource Library Def                                          pc_resourcelibdef
 Build Info                                                    pc_buildinfo
+Secure Resource Library                                       ps3_securelib (PS3 extension)
 ```
