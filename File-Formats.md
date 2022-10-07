@@ -58,4 +58,7 @@ Behavior Tree Entity Type                           AIBX      pc_entitytype
 Behavior Tree Entity Blueprint                      AIBB      pc_entityblueprint
 Contract File                                       CONT
 Resource ID Collection                              RESC
+Layout Def                                                    pc_layoutdef
+Resource Library Def                                          pc_resourcelibdef
+Build Info                                                    pc_buildinfo
 ```
