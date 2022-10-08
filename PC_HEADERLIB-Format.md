@@ -28,8 +28,8 @@ struct SResourceHeaderHeader
 class SHeaderLibrary
 {
     TArray<SHeaderLibraryChunk> chunks;
-    TArray<ZString> externalResourceIds;
-    long long ridSource; //Hash of source resource
+    TArray<ZString> externalResourceIds; //Header library references
+    long long ridSource; //Hash of source resource (TEMP)
 };
 
 struct SHeaderLibraryChunk
