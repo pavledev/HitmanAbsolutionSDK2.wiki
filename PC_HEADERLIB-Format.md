@@ -7,7 +7,7 @@ class HeaderLibrary
     unsigned int firstResourceIDOffset;
     unsigned int flag;
     TArray<unsigned int> resourceIDOffsets;
-    TArray<string> resourceIDs;
+    TArray<string> resourceIDs; //(It contains resource id of id map and it also contains resource ids of  global resources which are references of some resources)
     SHeaderLibrary headerLibrary;
 };
 
