@@ -2,11 +2,11 @@
 class HeaderLibrary
 {
     SResourceHeaderHeader resourceHeaderHeader;
-    unsigned int numberOfReferences;
-    unsigned int flagOffset;
-    unsigned int firstResourceIDOffset;
-    unsigned int flag;
-    TArray<unsigned int> resourceIDOffsets;
+    unsigned int referenceCount;
+    unsigned int flagOffset; //Offset of first flag
+    unsigned int firstResourceIDOffset; //Offset of first resource id
+    unsigned int flag; //Flag of first reference
+    TArray<unsigned int> resourceIDOffsets; //Offsets of resource ids
     TArray<string> resourceIDs; //It contains resource id of id map and it also contains resource ids of  global resources which are references of some resources
     SHeaderLibrary headerLibrary;
 };
