@@ -7,7 +7,7 @@ class HeaderLibrary
     unsigned int firstResourceIDOffset; //Offset of first resource id
     unsigned int flag; //Flag of first reference
     TArray<unsigned int> resourceIDOffsets; //Offsets of resource ids
-    TArray<string> resourceIDs; //It contains resource id of id map and it also contains resource ids of global resources which are references of some resources (references are only install dependencies (exception is id map which is media streamed))
+    TArray<string> resourceIDs; //It contains resource id of id map and it also contains resource ids of global resources which are references of some resources (references are only install dependencies (exception is id map reference which is media streamed))
     SHeaderLibrary headerLibrary;
 };
 
