@@ -96,5 +96,9 @@
 ## Props (Cars, Gas Cylinders, Petrol Cans)
 - [List All Props](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/List-All-Props)
 
-## Initial weapon and outfit
+## Initial Weapon And Outfit
 - [Set Initial Weapon And Outfit](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Set-Initial-Weapon-And-Outfit)
+
+## Change Model
+- [Player](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Change-Model-Of-Player)
+- [Actor](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Change-Model-Of-Actor)
