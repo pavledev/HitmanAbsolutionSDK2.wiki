@@ -61,5 +61,5 @@ Resource ID Collection                              RESC
 Layout Definition                                             pc_layoutdef
 Resource Library Definition                                   pc_resourcelibdef
 Build Info                                                    pc_buildinfo
-Secure Resource Library                                       ps3_securelib (PS3 only)
+Secure Resource Library                             RLIB      ps3_securelib (PS3 only)
 ```
