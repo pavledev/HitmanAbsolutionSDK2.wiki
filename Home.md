@@ -58,6 +58,7 @@
 - [Global Resource Index (GIDX)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
 - [Text List (TELI)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
 - [Render Primitive (PRIM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Render-Primitive)
+- [Bone Rig (BORG)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Bone-Rig)
 - [Chart Type (ChrT)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Chart-Type)
 - Localization
   - [Localization Resource (LOCR)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Localization-Resource)
