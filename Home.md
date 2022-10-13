@@ -54,6 +54,7 @@
 
 - Morpheme
   - [Morpheme Runtime Network (MRTN)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Morpheme-Runtime-Network)
+  - [Morpheme Runtime Rig (MRTR)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Morpheme-Runtime-Rig)
 
 - [Global Resource Index (GIDX)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Resource-Index)
 - [Text List (TELI)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Text-List)
