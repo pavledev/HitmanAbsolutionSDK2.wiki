@@ -67,6 +67,7 @@
   - [Localization Multi Language Resource (LOCM)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/MultiLanguage-Resource)
 - [Navmesh (NMSH)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Navmesh)
 - [Scatter Data (SCDA)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/ScatterData)
+- [Reasoning Grid (AIRG)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Reasoning-Grid)
 
 ## Resource Name Hashing (MD5)
 - [Library Resource Name Hashing](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Library-Resource-Name-Hashing)
