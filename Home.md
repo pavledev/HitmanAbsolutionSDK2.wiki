@@ -27,6 +27,7 @@
 
 - Behavior Tree
   - [Behavior Tree Entity Blueprint (AIBB)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Behavior-Tree-Entity-Blueprint)
+  - [Compiled Behavior Tree (AIBZ)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Compiled-Behavior-Tree)
 
 - Crowd
   - [Crowd Map Data (CRMD)](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Crowd-Map-Data)
