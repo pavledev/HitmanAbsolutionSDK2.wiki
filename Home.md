@@ -106,3 +106,6 @@
 ## Change Model
 - [Player](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Change-Model-Of-Player)
 - [Actor](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Change-Model-Of-Actor)
+
+## Global Variables
+- [Names](https://github.com/pavledev/HitmanAbsolutionSDK/wiki/Global-Variables)
