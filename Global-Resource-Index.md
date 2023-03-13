@@ -1,9 +1,12 @@
 ```cpp
-struct SResourceInstanceInfo
+struct SResourceIndexFolder
 {
-    unsigned int m_MaxNumElements;
-    unsigned int m_RequestedNumElements;
-    TResourcePtr<IEntityBlueprintFactory> m_pBluePrint;
-    TArray<SRigidBodyElement> m_aElements;
+    ZString name;
+    TArray<int> resourceIndices;
+};
+
+struct SResourceIndex
+{
+    TArray<SResourceIndexFolder> folders;
 };
 ```
