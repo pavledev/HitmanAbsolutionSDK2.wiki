@@ -9,7 +9,7 @@ struct STextListEntry
 
 struct TextList
 {
-    unsigned int numberOfEntries;
+    unsigned int entryCount;
     std::vector<STextListEntry> entries;
 };
 ```
